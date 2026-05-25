@@ -1,0 +1,6 @@
+{
+  "name": "Swagat Family Restaurant",
+  "description": "Authentic flavors. Warm family moments. Freshly cooked happiness served every day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
